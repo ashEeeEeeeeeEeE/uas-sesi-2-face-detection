@@ -1,0 +1,13 @@
+﻿.env
+*.env
+*.db
+*.db-wal
+*.db-shm
+.htpasswd
+*.crt
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+.venv/
+venv/
